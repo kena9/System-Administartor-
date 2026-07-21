@@ -1,0 +1,20 @@
+# Log transcripts generated at runtime
+logs/
+*.log
+onboarding_log_*.txt
+onboarding_*.csv
+
+# Local environment / secrets — never commit real credentials
+*.env
+secrets.*
+*.pfx
+*.key
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
